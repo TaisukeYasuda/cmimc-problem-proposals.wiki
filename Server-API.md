@@ -1,6 +1,3 @@
-# Server API
-Aside from `/signup` and `/login`, all API routes are subroutes of `/api`. 
-
 ## Authentication Routes
 * `POST /signup`: Requires `{ name, email, andrewid, password }`
 * `POST /login`: Requires `{ email, password }`
