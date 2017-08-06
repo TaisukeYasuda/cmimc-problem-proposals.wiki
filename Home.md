@@ -1,5 +1,5 @@
-# CMIMC Problem Proposals
-Web app for organizing problem proposals for the Carnegie Mellon Informatics and Mathematics Competition.
+# Contributing to CMIMC Problem Proposals
+This project is a web app for organizing problem proposals for the Carnegie Mellon Informatics and Mathematics Competition.
 
 ## Development
 This project runs on a Node JS server and a MySQL database and serves a frontend based on React and Redux. 
